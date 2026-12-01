@@ -1,0 +1,7 @@
+print("Hello World")
+print(5)
+print("Akash Dubey")
+print("Shree Radhe")
+print("Jai Shree Krishna")
+print(18)
+print("Love You")
